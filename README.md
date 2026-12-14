@@ -253,4 +253,5 @@ No hardcoded credentials are shipped in the codebase. To test or evaluate the li
 4. **3:30 – 4:30 — Technical Challenges & Resilience**: Briefly walk through `backend/internal/votes/service.go` (MongoDB authoritative unique index `(poll_id, participant_id)` before Redis increment), `backend/internal/redis/redis.go` (TLS `rediss://`, `TxPipeline`, `ReconcileActivePolls` recovery), and `backend/internal/realtime/hub.go` (room isolation + exponential-backoff Pub/Sub reconnect).
 5. **4:30 – 5:00 — Security & AI Disclosure**: Highlight `HttpOnly` cookie + in-memory Bearer auth, CSRF origin validation, `TRUSTED_PROXIES`, rate limiting, and transparent disclosure of AI assistance used during development and testing.
 #   Q u o r u m - L i v e - P o l l i n g - S y s t e m  
+ #   Q u o r u m - L i v e - P o l l i n g - S y s t e m  
  
